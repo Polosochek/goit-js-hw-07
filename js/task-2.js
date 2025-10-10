@@ -27,9 +27,11 @@ const images = [
 const gallery = document.getElementsByClassName("gallery")[0];
 
 images.forEach(image => {
+const li=document.createElement("li");
   const imgEl = document.createElement("img");
   imgEl.src = image.url;
   imgEl.alt = image.alt;
   imgEl.style="width:400px; height:400px;border-radius:30px;margin:20px;"
-  gallery.appendChild(imgEl);
+  li.append(imgEl);
+  gallery.append(li);
 });
