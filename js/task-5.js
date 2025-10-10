@@ -8,5 +8,5 @@ const body=document.querySelector("body");
 const span=document.getElementsByClassName("color")[0];
 but.addEventListener("click", function(){
 body.style.backgroundColor=getRandomHexColor();
-span.textContent=getRandomHexColor();
+span.textContent=body.style.backgroundColor;
 })
